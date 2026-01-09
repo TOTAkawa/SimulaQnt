@@ -1,0 +1,17 @@
+# Build artifacts
+*.exe
+*.obj
+*.o
+build/
+
+# IDE files
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+
+# Result files (opcional - você pode versionar alguns)
+result.json
+simulation_result.json
+
+vcpkg/
