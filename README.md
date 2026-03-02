@@ -11,6 +11,7 @@ Simulador quântico leve e acessível, desenvolvido em C++23.
 ## Requisitos
 - Windows 10/11
 - GCC 15.2.0+ (MinGW-w64 UCRT)
+- Linux(Ubuntu, Fedora, Debian, Arch, Etc)
 
 ## Como compilar
 ```powershell
